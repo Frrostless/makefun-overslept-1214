@@ -1,7 +1,7 @@
 import os
 
-# Oversleeping excuse entry, version 2: one line, 120 characters or fewer.
-ENTRY = "My brother called at 6:40 to say he was outside; he was outside his own house, in Ohio, and needed directions home."
+# Oversleeping excuse entry, version 3: one line, 120 characters or fewer.
+ENTRY = "My coworker texted \"Don't rush\" at 6:22, and I have waited three years for someone to say it like they meant it."
 
 assert 1 <= len(ENTRY) <= 120, len(ENTRY)
 
